@@ -1,0 +1,16 @@
+/home/thegunn/github/STryMon/firmware/Core/Src/app.c:61:13:mark_dsp_unsynced	16	static
+/home/thegunn/github/STryMon/firmware/Core/Src/app.c:74:13:show_boot_line	24	static
+/home/thegunn/github/STryMon/firmware/Core/Src/app.c:90:13:diag_line	24	static
+/home/thegunn/github/STryMon/firmware/Core/Src/app.c:107:13:draw_boot_diag_live	136	static
+/home/thegunn/github/STryMon/firmware/Core/Src/app.c:156:13:draw_boot_diag	96	static
+/home/thegunn/github/STryMon/firmware/Core/Src/app.c:246:6:app_init	32	static
+/home/thegunn/github/STryMon/firmware/Core/Src/app.c:334:6:app_tick_1ms	8	static
+/home/thegunn/github/STryMon/firmware/Core/Src/app.c:343:13:build_pc_map	248	static
+/home/thegunn/github/STryMon/firmware/Core/Src/app.c:355:13:send_midi_out	24	static
+/home/thegunn/github/STryMon/firmware/Core/Src/app.c:372:13:do_load_preset	264	static
+/home/thegunn/github/STryMon/firmware/Core/Src/app.c:410:13:do_action	40	static
+/home/thegunn/github/STryMon/firmware/Core/Src/app.c:483:13:flush_pending	40	static
+/home/thegunn/github/STryMon/firmware/Core/Src/app.c:518:13:handle_midi_msg	96	static
+/home/thegunn/github/STryMon/firmware/Core/Src/app.c:582:13:handle_midi	88	static
+/home/thegunn/github/STryMon/firmware/Core/Src/app.c:604:13:handle_link_frames	80	static
+/home/thegunn/github/STryMon/firmware/Core/Src/app.c:619:6:app_run_once	96	static

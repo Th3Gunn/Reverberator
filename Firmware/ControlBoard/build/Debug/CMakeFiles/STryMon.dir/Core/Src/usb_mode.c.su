@@ -1,0 +1,10 @@
+/home/thegunn/github/STryMon/firmware/Core/Src/usb_mode.c:21:13:usb_mode_start_device	4	static
+/home/thegunn/github/STryMon/firmware/Core/Src/usb_mode.c:22:13:usb_mode_start_host	4	static
+/home/thegunn/github/STryMon/firmware/Core/Src/usb_mode.c:23:13:usb_mode_stop_stack	4	static
+/home/thegunn/github/STryMon/firmware/Core/Src/usb_mode.c:28:13:id_drive_low	8	static
+/home/thegunn/github/STryMon/firmware/Core/Src/usb_mode.c:34:13:id_release	8	static
+/home/thegunn/github/STryMon/firmware/Core/Src/usb_mode.c:48:6:usb_mode_vbus	24	static
+/home/thegunn/github/STryMon/firmware/Core/Src/usb_mode.c:59:6:usb_mode_vbus_is_on	4	static
+/home/thegunn/github/STryMon/firmware/Core/Src/usb_mode.c:67:6:usb_mode_init	8	static
+/home/thegunn/github/STryMon/firmware/Core/Src/usb_mode.c:80:6:usb_mode_set	16	static
+/home/thegunn/github/STryMon/firmware/Core/Src/usb_mode.c:114:12:usb_mode_get	4	static

@@ -1,0 +1,5 @@
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usb_device.c:14:6:MX_USB_DEVICE_Init	8	static
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usb_device.c:31:6:MX_USB_DEVICE_DeInit	8	static
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usb_device.c:41:6:usb_midi_send_msg	16	static
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usb_device.c:51:6:usb_mode_start_device	8	static
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usb_device.c:56:6:usb_mode_stop_stack	8	static

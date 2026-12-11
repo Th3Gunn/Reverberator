@@ -1,0 +1,8 @@
+../Core/Src/link_slave.c:28:13:send_frame	96	static
+../Core/Src/link_slave.c:37:13:send_ack	16	static
+../Core/Src/link_slave.c:42:13:send_nak	24	static
+../Core/Src/link_slave.c:48:6:link_slave_init	16	static
+../Core/Src/link_slave.c:58:6:link_slave_on_rx_cplt	80	static,ignoring_inline_asm
+../Core/Src/link_slave.c:73:6:link_slave_rearm	8	static
+../Core/Src/link_slave.c:80:16:apply_param_set	24	static
+../Core/Src/link_slave.c:149:6:link_slave_task	88	static,ignoring_inline_asm

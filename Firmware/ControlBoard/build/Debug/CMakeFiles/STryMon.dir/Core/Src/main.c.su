@@ -1,0 +1,15 @@
+/home/thegunn/github/STryMon/firmware/Core/Src/main.c:82:5:main	8	static
+/home/thegunn/github/STryMon/firmware/Core/Src/main.c:135:6:SystemClock_Config	88	static
+/home/thegunn/github/STryMon/firmware/Core/Src/main.c:181:13:MX_ADC1_Init	24	static
+/home/thegunn/github/STryMon/firmware/Core/Src/main.c:251:13:MX_SPI2_Init	8	static
+/home/thegunn/github/STryMon/firmware/Core/Src/main.c:289:13:MX_SPI3_Init	8	static
+/home/thegunn/github/STryMon/firmware/Core/Src/main.c:327:13:MX_USART1_UART_Init	8	static
+/home/thegunn/github/STryMon/firmware/Core/Src/main.c:370:13:MX_USART2_UART_Init	8	static
+/home/thegunn/github/STryMon/firmware/Core/Src/main.c:403:13:MX_USB_OTG_FS_USB_Init	4	static
+/home/thegunn/github/STryMon/firmware/Core/Src/main.c:422:13:MX_DMA_Init	16	static
+/home/thegunn/github/STryMon/firmware/Core/Src/main.c:440:13:MX_GPIO_Init	48	static
+/home/thegunn/github/STryMon/firmware/Core/Src/main.c:531:6:USART1_IRQHandler	8	static
+/home/thegunn/github/STryMon/firmware/Core/Src/main.c:536:6:USART2_IRQHandler	8	static
+/home/thegunn/github/STryMon/firmware/Core/Src/main.c:545:6:HAL_UART_ErrorCallback	32	static
+/home/thegunn/github/STryMon/firmware/Core/Src/main.c:555:6:HAL_UART_RxCpltCallback	16	static
+/home/thegunn/github/STryMon/firmware/Core/Src/main.c:567:6:Error_Handler	4	static,ignoring_inline_asm

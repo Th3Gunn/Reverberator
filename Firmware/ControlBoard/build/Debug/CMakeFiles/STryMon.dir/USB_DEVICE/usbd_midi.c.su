@@ -1,0 +1,12 @@
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usbd_midi.c:124:13:ring_push	24	static
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usbd_midi.c:135:10:usbd_midi_receive	24	static
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usbd_midi.c:145:6:usbd_midi_ready	4	static
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usbd_midi.c:151:16:cin_len	16	static
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usbd_midi.c:167:16:midi_init	24	static
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usbd_midi.c:196:16:midi_deinit	16	static
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usbd_midi.c:215:16:midi_setup	24	static
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usbd_midi.c:268:16:midi_data_in	24	static
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usbd_midi.c:279:16:midi_data_out	40	static
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usbd_midi.c:302:9:usbd_midi_send	32	static
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usbd_midi.c:333:17:midi_get_cfg_desc	16	static
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usbd_midi.c:339:17:midi_get_dev_qualifier	16	static

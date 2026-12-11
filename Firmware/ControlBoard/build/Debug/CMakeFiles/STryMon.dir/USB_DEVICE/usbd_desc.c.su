@@ -1,0 +1,8 @@
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usbd_desc.c:74:13:hex_to_unicode	32	static
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usbd_desc.c:83:17:Device_Desc	16	static
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usbd_desc.c:90:17:LangID_Desc	16	static
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usbd_desc.c:97:17:Manufacturer_Desc	16	static
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usbd_desc.c:104:17:Product_Desc	16	static
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usbd_desc.c:111:17:Serial_Desc	32	static
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usbd_desc.c:126:17:Config_Desc	16	static
+/home/thegunn/github/STryMon/firmware/USB_DEVICE/usbd_desc.c:133:17:Interface_Desc	16	static

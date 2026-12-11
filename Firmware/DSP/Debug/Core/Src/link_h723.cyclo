@@ -1,0 +1,10 @@
+../Core/Src/link_h723.c:8:10:link_crc16	4
+../Core/Src/link_h723.c:25:8:link_build	4
+../Core/Src/link_h723.c:58:6:link_parser_reset	1
+../Core/Src/link_h723.c:64:6:link_parser_feed	15
+../Core/Src/link_h723.c:142:8:link_build_preset_load	1
+../Core/Src/link_h723.c:147:8:link_build_param_set	1
+../Core/Src/link_h723.c:158:8:link_build_bypass_set	2
+../Core/Src/link_h723.c:164:8:link_build_master_vol	1
+../Core/Src/link_h723.c:173:8:link_build_ping	1
+../Core/Src/link_h723.c:178:8:link_build_state_get	1

@@ -1,0 +1,348 @@
+(footprint "SW_DPDT_CK_JS202011JCQN"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Sub-miniature slide switch, vertical, SMT J bend https://dznh3ojzb2azq.cloudfront.net/products/Slide/JS/documents/datasheet.pdf")
+	(tags "switch DPDT SMT")
+	(property "Reference" "REF**"
+		(at 0 -3.05 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "2806940b-c905-443f-b929-acf89114f0d2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW_DPDT_CK_JS202011JCQN"
+		(at 0 3.15 0)
+		(layer "F.Fab")
+		(uuid "27db12e2-2052-4d19-b0d2-678fdd11536b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "134a4507-c8c1-42ce-81dd-12a23bff78a3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2abbb66b-daee-4c83-a162-f969f8aa9372")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.61 -1.91)
+		(end -4.61 1.91)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5097a74d-5759-44eb-b5e3-3d08710522c5")
+	)
+	(fp_line
+		(start -4.61 1.91)
+		(end -3.26 1.91)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c1153b33-0c0c-4ebe-b1b3-57ddca2afbd7")
+	)
+	(fp_line
+		(start -3.26 -1.91)
+		(end -4.61 -1.91)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ec1103cb-f4af-4bf3-a28e-4611951c74ce")
+	)
+	(fp_line
+		(start -0.76 -1.91)
+		(end -1.74 -1.91)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fb77e524-5868-452f-8110-1180de842b43")
+	)
+	(fp_line
+		(start -0.76 1.91)
+		(end -1.74 1.91)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9cfccbec-65d9-4ca3-91fe-cd64c7453eff")
+	)
+	(fp_line
+		(start 1.74 -1.91)
+		(end 0.76 -1.91)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "90ee1dbc-b104-4db9-a24d-ee1f62f2e0fe")
+	)
+	(fp_line
+		(start 1.74 1.91)
+		(end 0.76 1.91)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fcf2f9e0-e0fd-4fc1-9679-9d8834c2198f")
+	)
+	(fp_line
+		(start 4.61 -1.91)
+		(end 3.26 -1.91)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "866f9c92-2aa2-4302-8d21-7952b8859faa")
+	)
+	(fp_line
+		(start 4.61 -1.91)
+		(end 4.61 1.91)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a657eb5b-aa30-4923-8dd0-da87d4a9efc1")
+	)
+	(fp_line
+		(start 4.61 1.91)
+		(end 3.26 1.91)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "273e2a48-0dfd-42a9-9889-49036a1a01a9")
+	)
+	(fp_line
+		(start -4.75 -2.25)
+		(end -4.75 2.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fee40e0f-aaa2-4c2c-821e-e06a13b5d95c")
+	)
+	(fp_line
+		(start -4.75 -2.25)
+		(end 4.75 -2.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1d09c94e-28f0-4c66-a278-38d7ad69808e")
+	)
+	(fp_line
+		(start 4.75 -2.25)
+		(end 4.75 2.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d1b4a3cb-715d-4b27-b46e-46153a8b468d")
+	)
+	(fp_line
+		(start 4.75 2.25)
+		(end -4.75 2.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c6621d7c-a67f-448c-9595-da2208ba44ce")
+	)
+	(fp_line
+		(start -4.5 -1.8)
+		(end 4.5 -1.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "15c62010-f4f7-4ca7-8d93-b9852931b769")
+	)
+	(fp_line
+		(start -4.5 1.8)
+		(end -4.5 -1.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4f2cfccc-9781-4e7d-b1ae-7be76e820d57")
+	)
+	(fp_line
+		(start -1.75 -0.75)
+		(end -1.75 0.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "88fd9fa2-0160-4e42-9f59-7d0a2e1f7c65")
+	)
+	(fp_line
+		(start -1.75 -0.75)
+		(end 1.75 -0.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1eab0f6c-4fea-4c96-bc84-05775a931f24")
+	)
+	(fp_line
+		(start -0.25 -0.75)
+		(end -0.25 0.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e2a4b9fb-c83d-444c-9bd4-73c80a28706d")
+	)
+	(fp_line
+		(start 1.75 -0.75)
+		(end 1.75 0.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a145be77-82be-413c-a444-06fc8d3d65ff")
+	)
+	(fp_line
+		(start 1.75 0.75)
+		(end -1.75 0.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c790b601-0c45-4e18-a189-6e485afdc742")
+	)
+	(fp_line
+		(start 4.5 -1.8)
+		(end 4.5 1.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "10d466af-02d4-4059-9613-bc966fe2ebda")
+	)
+	(fp_line
+		(start 4.5 1.8)
+		(end -4.5 1.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5ce9f44a-49ee-4e08-a8b8-4cc50448f1eb")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -3.05 0)
+		(layer "F.Fab")
+		(uuid "354a5d59-39e2-456b-8d39-804d1bfa5b7c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.5 -2.625)
+		(size 1 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "8f0bd0ce-1af4-4d49-bd2e-fdf3fd8e9eb2")
+	)
+	(pad "2" smd rect
+		(at 0 -2.625)
+		(size 1 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f42cb166-3ba7-46e6-8391-63f9f37d4602")
+	)
+	(pad "3" smd rect
+		(at 2.5 -2.625)
+		(size 1 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "73c936a3-63c0-4295-b931-a0e362af854a")
+	)
+	(pad "4" smd rect
+		(at -2.5 2.625)
+		(size 1 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2f0c4a17-291c-417e-acdb-83a269d910e1")
+	)
+	(pad "5" smd rect
+		(at 0 2.625)
+		(size 1 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "8771dfcd-0557-47f6-acfc-06483c92f169")
+	)
+	(pad "6" smd rect
+		(at 2.5 2.625)
+		(size 1 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3b95e670-08af-4d94-a988-3df4ee7f12f4")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_DPDT_CK_JS202011JCQN.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

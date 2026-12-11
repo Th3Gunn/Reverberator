@@ -1,0 +1,5 @@
+(version 1)
+(rule "Clearance_Zone_to_HighSpeed"
+  (constraint clearance (min 0.5mm))
+  (condition "A.Type == 'Zone' && B.NetClass == 'HighSpeed'")
+)

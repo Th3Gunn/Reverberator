@@ -1,0 +1,6 @@
+/home/thegunn/github/STryMon/firmware/build/Debug/CMakeFiles/STryMon.dir
+/home/thegunn/github/STryMon/firmware/build/Debug/CMakeFiles/edit_cache.dir
+/home/thegunn/github/STryMon/firmware/build/Debug/CMakeFiles/rebuild_cache.dir
+/home/thegunn/github/STryMon/firmware/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+/home/thegunn/github/STryMon/firmware/build/Debug/cmake/stm32cubemx/CMakeFiles/edit_cache.dir
+/home/thegunn/github/STryMon/firmware/build/Debug/cmake/stm32cubemx/CMakeFiles/rebuild_cache.dir

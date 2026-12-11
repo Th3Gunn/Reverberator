@@ -1,0 +1,15 @@
+/home/thegunn/github/STryMon/firmware/cmake/stm32cubemx/../../Core/Inc/ui_input.h:75:20:ui_btn_is_held	16	static
+/home/thegunn/github/STryMon/firmware/cmake/stm32cubemx/../../Core/Inc/ui_input.h:102:24:ui_pot_value	16	static
+/home/thegunn/github/STryMon/firmware/cmake/stm32cubemx/../../Core/Inc/ui_input.h:110:20:ui_pot_primed	16	static
+/home/thegunn/github/STryMon/firmware/Core/Src/ui_input.c:21:6:ui_enc_init	16	static
+/home/thegunn/github/STryMon/firmware/Core/Src/ui_input.c:28:8:ui_enc_update	24	static
+/home/thegunn/github/STryMon/firmware/Core/Src/ui_input.c:59:6:ui_btn_init	16	static
+/home/thegunn/github/STryMon/firmware/Core/Src/ui_input.c:65:16:ui_btn_update	24	static
+/home/thegunn/github/STryMon/firmware/Core/Src/ui_input.c:98:6:ui_pot_init	16	static
+/home/thegunn/github/STryMon/firmware/Core/Src/ui_input.c:105:6:ui_pot_update	32	static
+/home/thegunn/github/STryMon/firmware/Core/Src/ui_input.c:129:9:ui_pot_scale	32	static
+/home/thegunn/github/STryMon/firmware/Core/Src/ui_input.c:198:6:ui_input_start_adc	16	static
+/home/thegunn/github/STryMon/firmware/Core/Src/ui_input.c:220:10:ui_input_adc_raw	16	static
+/home/thegunn/github/STryMon/firmware/Core/Src/ui_input.c:225:6:ui_input_init	96	static
+/home/thegunn/github/STryMon/firmware/Core/Src/ui_input.c:277:6:ui_input_poll_1ms	32	static
+/home/thegunn/github/STryMon/firmware/Core/Src/ui_input.c:323:6:ui_input_get	40	static,ignoring_inline_asm

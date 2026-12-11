@@ -1,0 +1,17 @@
+/home/thegunn/github/STryMon/firmware/Core/Src/hc595.c:6:6:hc595_seq_init	16	static
+/home/thegunn/github/STryMon/firmware/Core/Src/hc595.c:15:6:hc595_seq_tick	16	static
+/home/thegunn/github/STryMon/firmware/Core/Src/hc595.c:52:6:hc595_seq_take	24	static
+/home/thegunn/github/STryMon/firmware/Core/Src/hc595.c:78:20:pin	16	static
+/home/thegunn/github/STryMon/firmware/Core/Src/hc595.c:84:13:shift_bit	16	static
+/home/thegunn/github/STryMon/firmware/Core/Src/hc595.c:93:13:latch	8	static
+/home/thegunn/github/STryMon/firmware/Core/Src/hc595.c:100:6:hc595_write	24	static
+/home/thegunn/github/STryMon/firmware/Core/Src/hc595.c:128:6:hc595_init	16	static
+/home/thegunn/github/STryMon/firmware/Core/Src/hc595.c:147:6:hc595_tick_1ms	8	static
+/home/thegunn/github/STryMon/firmware/Core/Src/hc595.c:152:6:hc595_service	16	static
+/home/thegunn/github/STryMon/firmware/Core/Src/hc595.c:166:6:hc595_ready	4	static
+/home/thegunn/github/STryMon/firmware/Core/Src/hc595.c:171:9:hc595_phase	4	static
+/home/thegunn/github/STryMon/firmware/Core/Src/hc595.c:176:10:hc595_elapsed_ms	4	static
+/home/thegunn/github/STryMon/firmware/Core/Src/hc595.c:181:6:hc595_write_byte	16	static
+/home/thegunn/github/STryMon/firmware/Core/Src/hc595.c:186:6:hc595_set_bit	24	static
+/home/thegunn/github/STryMon/firmware/Core/Src/hc595.c:197:9:hc595_last_value	4	static
+/home/thegunn/github/STryMon/firmware/Core/Src/hc595.c:202:6:hc595_last_qh_prime	4	static

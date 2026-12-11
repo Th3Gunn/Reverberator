@@ -1,0 +1,63 @@
+Uruchomienie. Po włączeniu zasilania przez około 3,3 s wyświetlany jest ekran diagno-
+styczny, na którym trwa sekwencja startowa toru audio. Jeśli w tym czasie przytrzymany zostanie
+przełącznik C, ekran diagnostyczny pozostaje widoczny dopóki przycisk jest wciśnięty. Następnie
+pojawia się ekran główny.
+
+Ekran główny. W nagłówku widoczne są nazwa urządzenia, wskaźnik łącza z płytką DSP
+(OK – łącze działa, .. – trwa nawiązywanie, !! – utrata łącza), gwiazdka oznaczająca niezapisane
+zmiany oraz napis BYP, gdy blok pogłosu jest obejściowy. Poniżej wyświetlane są duże oznaczenie
+banku i litery presetu (na przykład B03 A) oraz nazwa presetu. Dolną część ekranu zajmują trzy
+parametry bieżącej strony, każdy z suwakiem i wartością w zakresie 0–127. Parametry są ułożone
+na stronach po trzy; ich lista zależy od wybranego silnika pogłosu (opisano niżej).
+
+Wybór presetu i banku. Krótkie wciśnięcie przełącznika A, B lub C ładuje odpowiedni pre-
+set bieżącego banku; preset ładowany jest w chwili puszczenia przycisku. Jednoczesne wciśnięcie
+przełączników A i B zmienia bank o jeden w górę, a B i C w dół. Zmieniony bank jest wyświetlany
+z napisem „A/B/C?” do chwili wciśnięcia litery, która potwierdza wybór presetu. Ponowne wciśnięcie
+litery aktywnego presetu wyłącza go (na ekranie głównym w nagłówku widać napis BYP), a kolejne
+wciśnięcie włącza go z powrotem.
+
+Zmiana parametrów. Pokrętło enkodera przesuwa zaznaczenie po liście parametrów;
+po przejściu na parametr z innej strony potencjometry przejmują parametry tej strony. Każdy
+potencjometr steruje jednym z trzech parametrów widocznych na ekranie. Po zmianie presetu
+albo strony potencjometr jest nieaktywny i oznaczony kropką, dopóki jego gałka nie zostanie
+przekręcona o kilka jednostek; dopiero wtedy przejmuje sterowanie parametrem. Zapobiega to
+skokowi wartości po zmianie presetu.
+
+Silnik pogłosu. Pierwszy parametr listy, ENGINE, wybiera silnik: FREEVERB, DATTORRO
+albo FDN. TYPE wybiera rodzaj w ramach silnika (DATTORRO: PLATE lub BLOOM, FDN: HADAMARD
+lub HOUSEHLD) i jest widoczny tylko dla silników, które mają więcej niż jeden rodzaj. Pozostałe
+parametry: VOLUME, MIX, DECAY, PREDELAY, LOW CUT i HIGH CUT są wspólne, SIZE i P2 (DIFFUS
+albo SWELL) nie dotyczą Freeverba, a P1 oznacza SPREAD (Freeverb), LFO RATE (Dattorro) lub
+MTX SIZE (FDN).
+
+Zapis, tryb live i nazwa. Przytrzymanie przełącznika A przez ponad 800 ms zapisuje
+bieżący preset w pamięci Flash. Przytrzymanie przełącznika B włącza tryb live (opisany niżej).
+Przytrzymanie przycisku enkodera (albo przełącznika C) wchodzi do edytora nazwy presetu.
+W edytorze pokrętło zmienia znak pod kursorem, przełączniki A i C przesuwają kursor w lewo
+i w prawo (do przodu przesuwa go także krótkie wciśnięcie enkodera), przełącznik B wstawia
+spację, przytrzymanie przełącznika A zapisuje preset, a przytrzymanie enkodera (albo przełącznika
+C) wraca do ekranu głównego.
+
+Tryb live. Ekran pokazuje wyłącznie nazwę presetu, jak największą (długą dzieli na dwie
+linie) i przygaszoną, gdy preset jest wyłączony. Przyciski presetów, zmiana banku i potencjo-
+metry działają jak zwykle, natomiast enkoder, zapis i edycja nazwy są zablokowane. Ponowne
+przytrzymanie przełącznika B wraca do ekranu głównego.
+
+Menu MIDI. Menu otwiera jednoczesne wciśnięcie przełączników A i C na ekranie głów-
+nym. Pokrętło zmienia wartość zaznaczonej pozycji, a zaznaczenie przesuwa krótkie wciśnięcie
+enkodera albo naciśnięcie przełączników A i C. Pozycje: RX KAN (kanał odbioru, OMNI albo 1–16),
+TX KAN (kanał nadawania), OUT TYP (wiadomość wysyłana po aktywacji presetu: OFF, PC albo
+CC), OUT D1 i OUT D2 (numer programu lub kontrolera oraz wartość CC) i IN PC (numer Program
+Change aktywujący ten preset, AUTO oznacza numer równy numerowi presetu). Przytrzymanie
+przełącznika A zapisuje zmiany, a przytrzymanie enkodera (albo przełącznika C) zamyka menu.
+Kanały obowiązują od razu po zmianie, zapis jest potrzebny, aby przetrwały wyłączenie.
+
+Sterowanie MIDI. Płytka odbiera komunikaty z wejścia MIDI (magistrala USB nie została
+uruchomiona). Odbierane są komunikaty z kanału ustawionego w menu MIDI (domyślnie wszystkie
+kanały). Program Change ładuje preset, któremu przypisano ten numer w menu MIDI; domyślnie
+jest to preset o tym samym numerze (numer 0 odpowiada bankowi 0, presetowi A, numer 3
+bankowi 1, presetowi A, zakres 0–47). Control Change numer 7 i 11 ustawia głośność główną,
+a numery 70–81 ustawiają kolejno parametry VOLUME, MIX, DECAY, SIZE, LOW CUT, HIGH CUT,
+TYPE, ENGINE, PREDELAY, P1, P2 i P3. Wszystkie wartości mają zakres 0–127.
+
